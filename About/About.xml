@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ModMetaData>
+  <name>Ideology Leadership Expanded - Faction Stability</name>
+  <packageId>astryl.LeadershipExpandedStability</packageId>
+  <author>astryl</author>
+  <description>[h1]♛ Leadership Expanded: Faction Stability[/h1]
+Every faction on the rim has a breaking point. This addon for Ideology Leadership Expanded gives every world faction a hidden Stability score from 0 to 100, a measure of how firmly their leadership holds together. Kill, kidnap, recruit, or convert the people who hold a faction's power and you shake the whole faction, and the consequences spread across raids, diplomacy, territory, and faith. It reads the strength of the factions around you from the simulation mods you already run, and falls back to its own model when they are absent. Ideology and Harmony are the only hard requirements, alongside the base Leadership Expanded.
+
+[h1]✦ A Breaking Point for Every Faction[/h1]
+[list]
+[*][b]Per faction stability[/b]: every faction carries a living score from 0 to 100, recomputed each day and saved with your game.
+[*][b]Drawn from the world[/b]: a faction's natural standing blends its military strength, population, economy, and claimed territory, read from your installed simulation mods.
+[*][b]Recovers and erodes[/b]: stability drifts back toward a faction's natural level over time, while a strike against its leaders drives it sharply down.
+[/list]
+
+[h1]✦ Strike at the Crown[/h1]
+A faction is only as steady as the people who lead it. The mod watches what happens to every faction's leader and role holders, and reacts to each fate differently:
+[list]
+[*][b]Killed or executed[/b]: the hardest blow to a faction's confidence.
+[*][b]Kidnapped or captured[/b]: a leader in chains is a faction adrift.
+[*][b]Recruited or converted[/b]: losing a leader to another cause cuts deep.
+[/list]
+Every strike is attributed to whoever was responsible, and this works for the whole rim, not just you. When two factions go to war and one loses its leader, the survivor remembers who did it.
+
+[h1]✦ Consequences That Cascade[/h1]
+
+A shaken faction is a weaker, more desperate one.
+[list]
+[*][b]Raiders lose heart[/b]: attackers from an unstable faction may break and flee, or defect to your colony outright.
+[*][b]Weaker raids[/b]: a faction in turmoil cannot field the force it normally would.
+[*][b]Grudges and bounties[/b]: wronged factions hold the act against the culprit, and a faction that loses its leader to your blade can post a bounty on the colonist who did it.
+[*][b]Revolts and lost ground[/b]: a collapsing faction can shed a settlement to the wild, and its grip on the world weakens.
+[/list]
+
+[h1]✦ The Schism[/h1]
+
+When a faction's stability truly collapses, it can tear in two. A splinter breaks away as a brand new, hostile faction with its own settlement and leader, and it carries a living copy of its parent's ideoligion. The breakaway faith begins as a near twin, then drifts apart over the years as its own creed takes shape. If the parent can spare a settlement, the splinter seizes it in the upheaval, and the two become bitter enemies.
+
+[h1]✦ Vassals, Bounties, and a Reactive Rim[/h1]
+Stability flows into the systems you already play with.
+[list]
+[*][b]Vassalage[/b]: a collapsing faction may have a settlement submit to you, while a faction that recovers its strength can reclaim a vassal you took from it.
+[*][b]A bounty economy[/b]: when one faction assassinates another's leader, the wronged faction can post a contract on the killer's leader, a job you are free to take.
+[*][b]Avenge your allies[/b]: when an ally's leader is murdered, you inherit the grudge.
+[/list]
+
+[h1]✦ Reputation Shapes the World[/h1]
+With Karma and Reputation installed, your colony's moral standing becomes a force of its own. A saintly colony draws disillusioned raiders to defect and steadies its allies, while a feared, corrupt colony rules its neighbors through dread. The way the world judges your strikes shifts with your name: deposing a tyrant reads as justice, while murdering a kind leader is remembered as villainy.
+
+[h1]✦ Seen at a Glance[/h1]
+With Modern Faction Menu installed, every faction shows a clean stability bar and band, from Stable down to Collapsing, with a tooltip that explains the state and a history graph that tracks every rise and fall across your campaign. An unstable faction is flagged the moment you open the menu.
+
+[h1]✦ Deep Mod Integration[/h1]
+Every integration is optional, detected at runtime, and silently does nothing if the mod is absent.
+[list]
+[*][b]World Domination[/b]: military strength feeds stability, and collapse stirs revolts.
+[*][b]Economics and Demography[/b]: population and inflation shape a faction's standing, and a collapse bleeds its people.
+[*][b]Faction Territories and Vassalage[/b]: claimed tiles count toward stability, and vassals change hands as factions rise and fall.
+[*][b]Simple Leadership[/b]: its faction and settlement leaders join the roster, and its power struggles feed a faction's stability.
+[*][b]Grudges and Simple Warrants[/b]: assassinations become revenge quests and world bounties.
+[*][b]Spread the Word[/b]: a leader's conversion is read as an act against their faction.
+[*][b]Karma and Reputation[/b]: your colony's standing colors how the rim answers your strikes.
+[/list]
+
+[h1]✦ Everything Is a Switch[/h1]
+Every consequence has its own toggle, and the weight of each world input and every event can be dialed in mod settings. Build the political layer you want, or pare it back to a single mechanic.
+
+[h1]✦ Requirements[/h1]
+[list]
+[*][b]Ideology[/b] (the official DLC).
+[*][b]Harmony[/b] (brrainz.harmony).
+[*][b]Ideology Leadership Expanded[/b] (the base mod).
+[/list]
+
+[hr][/hr]
+[i]Built for RimWorld 1.6. No throne sits easy.[/i]
+
+[h3] My Quality Commitment:[/h3]
+[list]
+[*] [b]Fully Tested:[/b] Every feature and line of code has been thoroughly tested in-game to ensure it functions as intended and integrates smoothly.
+[*] [b]Active Support:[/b] I am fully committed to maintaining this mod. If you encounter any bugs, compatibility issues, or unintended behavior, please report them in the comments or a dedicated discussion thread.
+[*] [b]No Abandonware:[/b] I will actively patch, refine, and update this mod to keep it working and up to standard.
+[*] [b]No Coffee:[/b] I will never ask for donations for AI created / assisted mods. I share these in the hopes they spark joy for someone, making AI generated content and then begging for money that could go to artists and people more deserving is NOT responsible AI usage.
+[/list]</description>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+    <li>
+      <packageId>Ludeon.RimWorld.Ideology</packageId>
+      <displayName>Ideology</displayName>
+    </li>
+    <li>
+      <packageId>astryl.IdeologyLeadershipExpanded</packageId>
+      <displayName>Ideology Leadership Expanded</displayName>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>Ludeon.RimWorld.Ideology</li>
+    <li>astryl.IdeologyLeadershipExpanded</li>
+    <li>VanillaExpanded.VIESAS</li>
+    <li>TSA.WorldDominationExperimental</li>
+    <li>pb3n.SimpleWarrants</li>
+    <li>TheOcean.Grudges</li>
+    <li>helldan.economicsdemography</li>
+    <li>jaeger972.factionterritories</li>
+  </loadAfter>
+</ModMetaData>
