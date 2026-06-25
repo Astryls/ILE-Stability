@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Events &amp; Detection - Faction Stability</title>
+<link rel="stylesheet" href="../assets/styles.css">
+<script>try{var t=localStorage.getItem("fs-theme");if(!t&&window.matchMedia&&matchMedia("(prefers-color-scheme:dark)").matches)t="dark";if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+</head><body>
+<nav id="site-nav"></nav>
+<div class="wiki"><aside class="wikiside" id="wikiside"></aside>
+<main class="doc">
+  <div class="breadcrumb"><a href="index.html">Wiki</a> / Events &amp; Detection</div>
+  <h1>Events &amp; Detection</h1>
+  <p class="sub">The five acts that strike a faction, how each is found, and how blame is assigned across the whole rim.</p>
+
+  <p>An event is anything that happens to a <a class="xref" href="role-holders.html">role holder</a>. Each kind carries its own base shock, scaled by the role's severity. The acts run from the brutal and permanent to the quiet and political.</p>
+
+  <h2>The five acts</h2>
+  <table class="t">
+    <tr><th>Act</th><th>Base shock</th><th>What it is</th></tr>
+    <tr><td>Killed</td><td class="num">30</td><td>A role holder dies. The hardest blow to a faction's confidence.</td></tr>
+    <tr><td>Executed</td><td class="num">24</td><td>A role holder put down deliberately, told apart from a battlefield death by the killing blow.</td></tr>
+    <tr><td>Kidnapped</td><td class="num">18</td><td>A role holder taken captive. A leader in chains is a faction adrift.</td></tr>
+    <tr><td>Recruited</td><td class="num">16</td><td>A role holder who changes allegiance to another faction.</td></tr>
+    <tr><td>Converted</td><td class="num">12</td><td>A role holder who takes up a different ideoligion.</td></tr>
+  </table>
+  <p>These are the base values; the actual shock is the base times the role's severity. A settlement leader at severity 0.65 who is killed costs about 20 stability, while the faction's supreme leader costs the full 30. Every value is a Mod Settings slider.</p>
+
+  <h2>How each act is detected</h2>
+  <ul>
+    <li><strong>Killed and Executed</strong>: caught at the moment a role holder dies. An execution is distinguished from an ordinary kill by the type of the killing blow.</li>
+    <li><strong>Kidnapped</strong>: caught when a role holder is taken captive.</li>
+    <li><strong>Recruited</strong>: caught when a role holder changes faction, for example when you win one over to your colony.</li>
+    <li><strong>Converted</strong>: caught when a role holder takes up a new ideoligion. This also covers conversions driven by Spread the Word's proselytizers.</li>
+  </ul>
+
+  <h2>Attribution, and why it works across the rim</h2>
+  <p>Every act records <strong>who was responsible</strong>, read from the instigator of the deed. This is the detail that makes the system feel alive: it does not only react to you. When two rival factions go to war and one kills the other's leader, the victim is destabilized and <em>remembers the aggressor</em>, with no player involvement at all.</p>
+
+  <div class="callout"><b>The whole world plays by these rules.</b> Faction against faction assassinations destabilize their victims, plant grudges between the rivals, and can even post bounties you are free to take. The rim's politics churn on their own, and you can step in wherever you like.</div>
+
+  <h2>What an event triggers</h2>
+  <p>Applying the shock is only the first step. The same event then routes a set of <a class="xref" href="consequences.html">consequences</a>: a grudge against the culprit, a possible bounty when you are the one responsible, and, when the victim is your ally and the culprit is a rival, a revenge quest of your own. The size and direction of those follow-ons depend on who struck, how senior the victim was, and your own standing through <a class="xref" href="karma.html">Karma</a>.</p>
+  <h2 id="math">The math</h2>
+  <p>An event applies its shock immediately and clamps the stored value, with no drift involved.</p>
+  <div class="math"><div class="mh">Applying an event</div><div class="eq">appliedShock = baseShock(kind) * severity
+stability    = clamp( stability - appliedShock, 0, 100 )</div></div>
+  <div class="vardef">
+    <div class="row"><div class="k">Killed</div><div class="d">base 30</div></div>
+    <div class="row"><div class="k">Executed</div><div class="d">base 24</div></div>
+    <div class="row"><div class="k">Kidnapped</div><div class="d">base 18</div></div>
+    <div class="row"><div class="k">Recruited</div><div class="d">base 16</div></div>
+    <div class="row"><div class="k">Converted</div><div class="d">base 12</div></div>
+  </div>
+  <p>The shock to stability is never scaled by morality; a dead leader is a dead leader. <a class="xref" href="karma.html">Karma</a> only scales the diplomatic follow-ons, the grudge and the bounty, not this number.</p>
+
+  <div class="pagenav" id="pagenav"></div>
+</main></div>
+<footer id="site-footer"></footer>
+<script src="../assets/app.js"></script>
+</body></html>
