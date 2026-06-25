@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settings Reference - Faction Stability</title>
+<link rel="stylesheet" href="../assets/styles.css">
+<script>try{var t=localStorage.getItem("fs-theme");if(!t&&window.matchMedia&&matchMedia("(prefers-color-scheme:dark)").matches)t="dark";if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+</head><body>
+<nav id="site-nav"></nav>
+<div class="wiki"><aside class="wikiside" id="wikiside"></aside>
+<main class="doc">
+  <div class="breadcrumb"><a href="index.html">Wiki</a> / Settings Reference</div>
+  <h1>Settings Reference</h1>
+  <p class="sub">Every weight, shock, threshold, and toggle, in one place. All values shown are defaults.</p>
+
+  <p>The whole mod is built to be tuned. Every consequence is a switch, every weight and shock is a slider, and every threshold is exposed. Build the political layer you want, or pare it back to a single mechanic.</p>
+
+  <h2>Baseline weights</h2>
+  <p>One slider per <a class="xref" href="composite-baseline.html">world input</a>. Each is greyed out when its mod is absent, and can go to zero to ignore that input.</p>
+  <table class="t">
+    <tr><th>Setting</th><th>Default</th></tr>
+    <tr><td>Military strength weight</td><td class="num">1.0</td></tr>
+    <tr><td>Population weight</td><td class="num">1.0</td></tr>
+    <tr><td>Price stability weight</td><td class="num">0.5</td></tr>
+    <tr><td>Territory weight</td><td class="num">1.0</td></tr>
+  </table>
+
+  <h2>Event shocks</h2>
+  <p>The base stability hit for each <a class="xref" href="events.html">act</a>, before role severity is applied.</p>
+  <table class="t">
+    <tr><th>Setting</th><th>Default</th></tr>
+    <tr><td>Killed</td><td class="num">30</td></tr>
+    <tr><td>Executed</td><td class="num">24</td></tr>
+    <tr><td>Kidnapped</td><td class="num">18</td></tr>
+    <tr><td>Recruited</td><td class="num">16</td></tr>
+    <tr><td>Converted</td><td class="num">12</td></tr>
+  </table>
+
+  <h2>Dynamics and thresholds</h2>
+  <table class="t">
+    <tr><th>Setting</th><th>Default</th></tr>
+    <tr><td>Recovery per day</td><td class="num">2.5</td></tr>
+    <tr><td>Defection / weaker-raid threshold</td><td class="num">35</td></tr>
+    <tr><td>Schism threshold</td><td class="num">15</td></tr>
+    <tr><td>Schism chance per day</td><td class="num">15%</td></tr>
+    <tr><td>Schism cooldown</td><td class="num">30 days</td></tr>
+    <tr><td>Schism ideo drift interval</td><td class="num">12 days</td></tr>
+    <tr><td>Vassal submit threshold</td><td class="num">20</td></tr>
+    <tr><td>Vassal loyalty (reclaim) threshold</td><td class="num">72</td></tr>
+  </table>
+
+  <h2>Consequence toggles</h2>
+  <p>Each of these can be turned off on its own: grudge, raid defection, weaker raids, schism, territory loss, population bleed, World Domination revolt, vassal submit, vassal breakaway, world bounties, and the ally revenge grudge.</p>
+
+  <h2>Integration toggles</h2>
+  <ul>
+    <li><strong>Simple Leadership</strong>: settlement leaders count as role holders; power voids and struggles drag stability; a collapse can ignite a power struggle.</li>
+    <li><strong>Karma &amp; Reputation</strong>: morality scales backlash; colony reputation shapes the world.</li>
+  </ul>
+
+  <div class="callout">Every integration is reflection based and detected at runtime, so the mod loads cleanly in any combination of the optional mods, and never breaks when one is missing. Turn the whole rim into a churning political simulation, or keep just the piece you came for.</div>
+
+  <div class="pagenav" id="pagenav"></div>
+</main></div>
+<footer id="site-footer"></footer>
+<script src="../assets/app.js"></script>
+</body></html>

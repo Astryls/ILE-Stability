@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simple Leadership - Faction Stability</title>
+<link rel="stylesheet" href="../assets/styles.css">
+<script>try{var t=localStorage.getItem("fs-theme");if(!t&&window.matchMedia&&matchMedia("(prefers-color-scheme:dark)").matches)t="dark";if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+</head><body>
+<nav id="site-nav"></nav>
+<div class="wiki"><aside class="wikiside" id="wikiside"></aside>
+<main class="doc">
+  <div class="breadcrumb"><a href="index.html">Wiki</a> / Simple Leadership</div>
+  <h1>Simple Leadership</h1>
+  <p class="sub">Real settlement leaders to strike, leadership turmoil that feeds stability, and a power struggle the collapse can ignite.</p>
+
+  <p><strong>Simple Leadership</strong> generates real world pawns as faction leaders and per settlement base leaders, and runs its own power void and power struggle events when a leader dies. This mod layers onto all of that. It is the integration that finally gives the system a granular leadership map to work against.</p>
+
+  <h2>Settlement leaders as role holders</h2>
+  <p>Simple Leadership gives every settlement its own named base leader. This mod adopts them into the <a class="xref" href="role-holders.html">roster</a> at severity <strong>0.65</strong>, just below a faction head. Killing, capturing, recruiting, or converting one destabilizes its faction through exactly the same pipeline as a faction leader, at a lighter weight.</p>
+  <p>This is what turns leadership into a real map of targets. Without it, a faction has a single head. With it, a faction has a head and a leader in every settlement, and a campaign can grind through them one by one. It is the granular shape the mod was always reaching for.</p>
+
+  <h2>Turmoil feeds stability</h2>
+  <p>Simple Leadership's own events are read straight into the baseline. A faction in turmoil reads as less stable, because it is.</p>
+  <ul>
+    <li>A faction in an active <strong>power void</strong>, its leadership seat empty, takes a stability drag of about <strong>15</strong>.</li>
+    <li>Each of its settlements caught in a <strong>power struggle</strong> adds a smaller drag, up to a cap.</li>
+  </ul>
+  <p>So when Simple Leadership's own machinery throws a faction into chaos after a leader dies, that chaos shows up directly in your stability readout, on top of the shock the death already dealt.</p>
+
+  <h2>A power struggle on collapse</h2>
+  <p>The tie also runs the other way. When a faction collapses past the schism threshold, there is a chance to <strong>ignite a Simple Leadership power struggle</strong> in one of its settlements, the political tremor before a full schism. This feeds Simple Leadership's own event system from this mod's collapse spectrum.</p>
+
+  <div class="callout"><b>Complementary, not competing.</b> Simple Leadership runs its own power void promotion and leader revenge raids when a leader dies. This mod does not override any of that. It adds the faction wide stability shock and the cascade of consequences on top, so the two run side by side, each doing what it does best.</div>
+
+  <h2>Settings</h2>
+  <p>Three toggles control this integration: whether settlement leaders count as role holders, whether power turmoil drags stability, and whether a collapse can ignite a power struggle. All three are on by default and silent when Simple Leadership is not installed.</p>
+  <h2 id="math">The math</h2>
+  <p>Simple Leadership's own events are read as a negative drag on the daily <a class="xref" href="composite-baseline.html">baseline</a>.</p>
+  <div class="math"><div class="mh">Leadership turmoil drag</div><div class="eq">turmoil = 0
+if faction in a power void:        turmoil = turmoil - 15
+struggles = count of the faction's settlements in a power struggle
+turmoil = turmoil - min(struggles * 4, 12)
+baseline = baseline + turmoil      // turmoil is &lt;= 0</div></div>
+  <p>And a settlement leader enters the <a class="xref" href="role-holders.html">severity table</a> at <code>0.65</code>, so striking one applies <code>baseShock * 0.65</code> exactly like any other role holder.</p>
+
+  <div class="pagenav" id="pagenav"></div>
+</main></div>
+<footer id="site-footer"></footer>
+<script src="../assets/app.js"></script>
+</body></html>

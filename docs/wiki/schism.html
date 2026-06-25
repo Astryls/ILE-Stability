@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Schism - Faction Stability</title>
+<link rel="stylesheet" href="../assets/styles.css">
+<script>try{var t=localStorage.getItem("fs-theme");if(!t&&window.matchMedia&&matchMedia("(prefers-color-scheme:dark)").matches)t="dark";if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+</head><body>
+<nav id="site-nav"></nav>
+<div class="wiki"><aside class="wikiside" id="wikiside"></aside>
+<main class="doc">
+  <div class="breadcrumb"><a href="index.html">Wiki</a> / The Schism</div>
+  <h1>The Schism</h1>
+  <p class="sub">When a faction's stability truly collapses, it can tear in two, and the breakaway carries a living, drifting faith.</p>
+
+  <p>The schism is the headline payoff of the whole system. It is what a sustained campaign against a faction's leadership builds toward, and it leaves a permanent mark on your world: a brand new faction that did not exist before, born from another's collapse.</p>
+
+  <h2>When it fires</h2>
+  <p>When a faction's stored stability falls below the <strong>schism threshold</strong> (default 15), each day carries a chance to trigger, <strong>15 percent per day</strong> by default. After a schism, that faction enters a <strong>30 day cooldown</strong> before it can split again. All three values are Mod Settings sliders, so you can make schisms a rare, dramatic event or a frequent churn.</p>
+
+  <h2>The split</h2>
+  <p>When a schism fires, a splinter breaks away as a real new faction:</p>
+  <ul>
+    <li>It spawns as a <strong>hostile faction with its own settlement and its own leader</strong>.</li>
+    <li>If the parent holds two or more settlements, the splinter <strong>seizes one</strong> in the upheaval, so the schism redraws the map.</li>
+    <li>The two factions are set as <strong>bitter enemies</strong> immediately.</li>
+  </ul>
+
+  <h2>The inherited faith</h2>
+  <p>This is the part that makes a schism feel like a true religious fracture rather than a generic new faction. The splinter does not roll a random ideoligion. Instead it <strong>inherits a living copy of its parent's faith</strong>, and that copy is fluid, the kind of ideoligion that can change over time.</p>
+  <ul>
+    <li>At birth the breakaway is a <strong>near twin</strong> of its parent, with a single belief already changed to mark the break.</li>
+    <li>The fluid faith then <strong>drifts</strong>, mutating roughly every twelve days, swapping one belief for another.</li>
+    <li>Over a long campaign, what began as one faith slowly becomes two distinct creeds, each with its own history.</li>
+  </ul>
+
+  <div class="callout"><b>A scar that grows.</b> Because the splinter's faith keeps drifting, a schism is not a one-time event you forget. Years later the two factions stand as a parent and its estranged child, their beliefs visibly diverged, a story written by the collapse you caused.</div>
+
+  <h2>After the split</h2>
+  <p>A schism is cathartic for the rump faction: shedding its dissenters, the parent recovers some stability. The new splinter is tracked from birth like any other faction, with its own baseline and its own breaking point. And because the two are now enemies, the schism often seeds further conflict, more assassinations, more grudges, and the chance of yet another split down the line.</p>
+
+  <h2>A note on Splits and Schisms</h2>
+  <p>Vanilla Ideology Expanded: Splits and Schisms handles schisms for the <em>player's</em> colony only, and cannot split an NPC faction. This NPC schism system is entirely the work of this mod. Where that mod is installed it is detected as a flavor sibling, but the NPC split is ours.</p>
+  <h2 id="math">The math</h2>
+  <p>A schism is a daily dice roll, gated by a threshold and a cooldown.</p>
+  <div class="math"><div class="mh">Schism trigger</div><div class="eq">when stability &lt; 15:
+    each day:  P(schism) = 0.15
+    if it fires, that faction cannot schism again for 30 days</div></div>
+  <p>Once a splinter exists, its inherited faith drifts on its own clock:</p>
+  <div class="math"><div class="mh">Ideo drift</div><div class="eq">every &gt;= 12 days:  swap one normal meme of the fluid ideoligion</div></div>
+  <p>The rump faction also recovers some stability when its dissenters leave, so a schism eases the pressure on the parent even as it spawns a new enemy.</p>
+
+  <div class="pagenav" id="pagenav"></div>
+</main></div>
+<footer id="site-footer"></footer>
+<script src="../assets/app.js"></script>
+</body></html>
